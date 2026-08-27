@@ -1,0 +1,8 @@
+# APKs and Large Binaries
+*.apk
+*.apks
+*.so
+*.dex
+apktool_out/build/
+*.keystore
+debug.keystore
